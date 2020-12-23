@@ -1,0 +1,3 @@
+- [구글 크롬 확장 프로그램 만들기](https://minwook-shin.github.io/chrome-extension/)
+- [Manifest file format](https://developer.chrome.com/docs/extensions/mv2/manifest/)
+- [Chrome extensions samples](https://github.com/GoogleChrome/chrome-extensions-samples)
